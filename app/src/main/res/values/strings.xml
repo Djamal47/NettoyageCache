@@ -1,0 +1,7 @@
+
+<resources>
+    <string name="app_name">Nettoyage Cache</string>
+    <string name="accessibility_description">
+        Service permettant d'automatiser le nettoyage du cache dans les paramètres Android.
+    </string>
+</resources>
